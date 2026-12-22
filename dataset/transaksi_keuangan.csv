@@ -1,0 +1,50 @@
+﻿deskripsi,jumlah,kategori
+makan nasi goreng,10000,Makanan
+membeli ayam goreng,15000,Makanan
+membeli roti,20000,Makanan
+makan bakso,25000,Makanan
+membeli mie ayam,30000,Makanan
+makan siang di restoran,35000,Makanan
+membeli sayuran,40000,Makanan
+membeli buah,45000,Makanan
+membeli sarapan,50000,Makanan
+membayar bensin mobil,10000,Transportasi
+membayar bensin motor,15000,Transportasi
+membayar tiket bus,20000,Transportasi
+membayar tiket kereta,25000,Transportasi
+membayar parkir,30000,Transportasi
+membayar taksi,35000,Transportasi
+membayar transportasi online,40000,Transportasi
+membayar tol,45000,Transportasi
+servis kendaraan,50000,Transportasi
+membeli tiket perjalanan,55000,Transportasi
+membeli buku kuliah,10000,Pendidikan
+membayar uang kursus,15000,Pendidikan
+membeli alat tulis,20000,Pendidikan
+membayar biaya sekolah,25000,Pendidikan
+membeli buku komputer,30000,Pendidikan
+membayar biaya pelatihan,35000,Pendidikan
+membeli modul belajar,40000,Pendidikan
+membayar biaya ujian,45000,Pendidikan
+membeli perlengkapan belajar,50000,Pendidikan
+membayar biaya pendidikan,55000,Pendidikan
+membeli vitamin,10000,Kesehatan
+membayar biaya dokter,15000,Kesehatan
+membeli obat,20000,Kesehatan
+membayar biaya rumah sakit,25000,Kesehatan
+membeli masker,30000,Kesehatan
+membayar pemeriksaan kesehatan,35000,Kesehatan
+membeli perlengkapan kesehatan,40000,Kesehatan
+membayar konsultasi dokter,45000,Kesehatan
+membeli obat batuk,50000,Kesehatan
+membayar biaya klinik,55000,Kesehatan
+membeli tiket bioskop,10000,Hiburan
+berlangganan layanan film,15000,Hiburan
+membeli tiket konser,20000,Hiburan
+bermain game,25000,Hiburan
+membeli perlengkapan hobi,30000,Hiburan
+mengunjungi tempat wisata,35000,Hiburan
+membeli tiket rekreasi,40000,Hiburan
+bermain bowling,45000,Hiburan
+membeli akses permainan,50000,Hiburan
+mengunjungi taman hiburan,55000,Hiburan
